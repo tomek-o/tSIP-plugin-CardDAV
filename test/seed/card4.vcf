@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-kasia
+FN:Katarzyna Nowak
+N:Nowak;Katarzyna;;;
+ORG:Platan;Development
+TEL;TYPE=CELL:+48 601 234 567
+TEL;TYPE=WORK:(022) 123-45-67
+EMAIL:kasia@example.com
+END:VCARD

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-pawel
+FN:Paweł Zieliński
+N:Zieliński;Paweł;;;
+TEL;TYPE=CELL:0601 987 654
+END:VCARD

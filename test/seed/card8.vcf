@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-long-name
+FN:Maximilian Friedrich von Oberhausen-Wittgenstein
+N:von Oberhausen-Wittgenstein;Maximilian Friedrich;;;
+TEL;TYPE=HOME:+1 (555) 010-2030
+TEL;TYPE=CELL:+1 555 010 2040
+END:VCARD

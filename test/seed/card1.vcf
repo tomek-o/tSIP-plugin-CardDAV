@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-anna
+FN:Anna Müller
+N:Müller;Anna;;;
+ORG:Müller GmbH;Sales
+NOTE:Prefers email\, call after 5pm
+TEL;TYPE=CELL:+48 22 123-45-67
+TEL;TYPE=WORK:
+ 0221234567
+END:VCARD

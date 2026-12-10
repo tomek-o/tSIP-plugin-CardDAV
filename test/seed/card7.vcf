@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-sip-only
+FN:Conference room
+TEL;TYPE=WORK:sip:conf-room@example.com
+END:VCARD

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-zoe
+FN:Zoë Øster
+N:Øster;Zoë;;;
+TEL;TYPE=CELL:+45 20 12 34 56
+END:VCARD

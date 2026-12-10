@@ -1,0 +1,13 @@
+[server]
+hosts = 127.0.0.1:5232
+
+[auth]
+type = htpasswd
+htpasswd_filename = /path/to/radicale/rad/users
+htpasswd_encryption = bcrypt
+
+[storage]
+filesystem_folder = /path/to/radicale/rad/data
+
+[logging]
+level = info

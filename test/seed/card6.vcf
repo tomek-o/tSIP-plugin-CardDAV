@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-helpdesk
+FN:Help desk
+ORG:Example Corp
+TEL;TYPE=WORK:+49 30 5555 0100
+TEL;TYPE=FAX:+49 30 5555 0199
+NOTE:Open Mon-Fri 8-17. Ticket system: call 1 for reception.
+END:VCARD
